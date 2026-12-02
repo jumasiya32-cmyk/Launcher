@@ -19,3 +19,6 @@ debug.keystore
 .build-outputs/
 *.apk
 *.aab
+.build-outputs/
+*.apk
+*.aab
