@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Nuru Launcher</string>
+    <string name="cd_control_panel">Fungua Control Panel</string>
+    <string name="cd_app_drawer">Fungua Programu Zote</string>
+    <string name="cd_settings">Mipangilio ya Launcher</string>
+    <string name="cd_search">Tafuta programu au hesabu</string>
+    <string name="cd_flashlight">Tochi</string>
+    <string name="cd_wallpaper">Picha ya mandhari</string>
+    <string name="notification_listener_label">Arifa za Nuru Launcher</string>
+</resources>

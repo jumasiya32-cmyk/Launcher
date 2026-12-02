@@ -1,0 +1,6 @@
+{
+  "name": "Nuru Launcher",
+  "description": "Launcher ya kisasa ya simu yenye Control Panel kamili, App Drawer ya haraka, na zana za mfumo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
